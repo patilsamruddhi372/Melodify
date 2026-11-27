@@ -10,3 +10,10 @@
 9 verbose logfile logs-max:10 dir:C:\Users\HP\Downloads\soundwave-full-updated-project\music-playlist-manager-final\%APPDATA%\npm-cache\_logs\2026-11-27T08_45_00_965Z-
 10 verbose logfile C:\Users\HP\Downloads\soundwave-full-updated-project\music-playlist-manager-final\%APPDATA%\npm-cache\_logs\2026-11-27T08_45_00_965Z-debug-0.log
 11 silly logfile done cleaning log files
+12 verbose cwd C:\Users\HP\Downloads\soundwave-full-updated-project\music-playlist-manager-final
+13 verbose os Windows_NT 10.0.19045
+14 verbose node v24.6.0
+15 verbose npm  v11.5.1
+16 verbose exit 1
+17 verbose code 1
+18 error A complete log of this run can be found in: C:\Users\HP\Downloads\soundwave-full-updated-project\music-playlist-manager-final\%APPDATA%\npm-cache\_logs\2026-11-27T08_45_00_965Z-debug-0.log
