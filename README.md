@@ -1,4 +1,4 @@
-# Soundwave — Music Playlist Manager
+# Melodify — Music Playlist Manager
 
 A responsive React music playlist manager built for the Frontend Developer Assignment.
 
@@ -67,7 +67,7 @@ npm run preview
 
 ## Design notes
 
-Soundwave uses a dark, music-inspired interface with lavender accents, editorial typography, compact track rows, artwork gradients, and a persistent player. CSS is used for custom styling and responsive behavior; Tailwind is not required because the assignment explicitly allows plain CSS.
+Melodify uses a dark, music-inspired interface with lavender accents, editorial typography, compact track rows, artwork gradients, and a persistent player. CSS is used for custom styling and responsive behavior; Tailwind is not required because the assignment explicitly allows plain CSS.
 
 ## What I would improve
 
@@ -77,13 +77,3 @@ Soundwave uses a dark, music-inspired interface with lavender accents, editorial
 - Add playlist artwork selection and export/import.
 - Add automated tests for playlist validation and ordering.
 
-## Suggested GitHub commit sequence
-
-Make several focused commits instead of one large commit:
-
-1. `chore: scaffold React app with Vite`
-2. `feat: load mock song library with Axios`
-3. `feat: add playlist CRUD and localStorage persistence`
-4. `feat: add search, genre filter and playlist controls`
-5. `feat: add simulated player and responsive UI`
-6. `docs: add setup and project notes`
